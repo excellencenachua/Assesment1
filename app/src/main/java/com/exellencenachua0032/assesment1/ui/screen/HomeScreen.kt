@@ -32,7 +32,7 @@ fun HomeScreen(navController: NavController) {
         }
     ) { paddingValues ->
 
-        // panggil composable content
+
         HomeContent(
             navController = navController,
             modifier = Modifier.padding(paddingValues)

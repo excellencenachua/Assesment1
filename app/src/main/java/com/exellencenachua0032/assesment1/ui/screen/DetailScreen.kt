@@ -24,7 +24,7 @@ fun DetailScreen(
     nama: String
 ) {
 
-    // dynamic deskripsi berdasarkan nama wisata
+
     val deskripsi = when(nama){
 
         "Pantai Pangandaran" ->
@@ -83,7 +83,7 @@ fun DetailContent(
     modifier: Modifier = Modifier
 ) {
 
-    // gambar dynamic juga
+
     val gambar = when(nama){
 
         "Pantai Pangandaran" -> R.drawable.pantai1
