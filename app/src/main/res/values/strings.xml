@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Wisata Indonesia</string>
+    <string name="deskripsi_pantai"> Pangandaran Beach, located in West Java, is one of Indonesia top tourist destinations, famous for its stunning sunrise and sunset views in one location, as well as white sand and calm waves.</string>
+    <string name="deskripsi_gunung">Mount Bromo (
+m asl) is an iconic active volcano in East Java, Indonesia, known for its breathtaking sunrise views,
+a vast sand sea caldera, and the culture of the Tenggerese people.</string>
+    <string name="deskripsi_toba">Lake Toba is the largest volcanic lake in the world and the deepest in Indonesia (meters).
+                                Located in North Sumatra, it was formed by a supervolcanic eruption 74,000 years ago. </string>
+</resources>
